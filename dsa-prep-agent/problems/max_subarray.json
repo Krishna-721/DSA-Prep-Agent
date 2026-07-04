@@ -1,0 +1,6 @@
+{
+    "problem_text": "Given an array of integers, find the contiguous subarray with the largest sum, and return that sum.",
+    "ground_truth_approach": "Use Kadane's algorithm: track a running sum, resetting it to the current element whenever the running sum drops below the current element. Track the maximum sum seen so far.",
+    "ground_truth_complexity": "O(n) time, O(1) space",
+    "problem_pattern": "sliding window / Kadane's algorithm"
+  }

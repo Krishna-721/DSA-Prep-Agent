@@ -1,0 +1,6 @@
+{
+    "problem_text": "Given a rotated sorted array with no duplicates, search for a target value and return its index, or -1 if not found.",
+    "ground_truth_approach": "Use modified binary search. At each step, determine which half of the array is properly sorted, then check if the target lies within that half's range to decide which half to search next.",
+    "ground_truth_complexity": "O(log n) time, O(1) space",
+    "problem_pattern": "binary search / rotated array"
+  }

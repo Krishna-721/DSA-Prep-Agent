@@ -1,0 +1,38 @@
+[
+  {
+    "problem_text": "Given an array of integers and a target, return indices of the two numbers that add up to target.",
+    "ground_truth_approach": "Use a hash map to store seen numbers and their indices. For each number, check if (target - number) exists in the map.",
+    "ground_truth_complexity": "O(n) time, O(n) space",
+    "problem_pattern": "hash_map"
+  },
+  {
+    "problem_text": "Given an array of integers, find the contiguous subarray with the largest sum, and return that sum.",
+    "ground_truth_approach": "Use Kadane's algorithm: track a running sum, resetting it whenever it drops below the current element. Track the max sum seen.",
+    "ground_truth_complexity": "O(n) time, O(1) space",
+    "problem_pattern": "sliding_window"
+  },
+  {
+    "problem_text": "Given a string, determine if it is a palindrome, considering only alphanumeric characters and ignoring case.",
+    "ground_truth_approach": "Two pointers from both ends moving inward, skipping non-alphanumeric characters, comparing case-insensitively.",
+    "ground_truth_complexity": "O(n) time, O(1) space",
+    "problem_pattern": "two_pointer"
+  },
+  {
+    "problem_text": "Given a rotated sorted array with no duplicates, search for a target value and return its index, or -1 if not found.",
+    "ground_truth_approach": "Modified binary search: at each step determine which half is properly sorted, check if target lies in that half's range to decide direction.",
+    "ground_truth_complexity": "O(log n) time, O(1) space",
+    "problem_pattern": "binary_search"
+  },
+  {
+    "problem_text": "Given a string, find the length of the longest substring without repeating characters.",
+    "ground_truth_approach": "Sliding window with a hash set tracking characters in the current window; shrink from the left when a duplicate is found.",
+    "ground_truth_complexity": "O(n) time, O(min(n, charset)) space",
+    "problem_pattern": "sliding_window"
+  },
+  {
+    "problem_text": "Given the root of a binary tree, return its maximum depth.",
+    "ground_truth_approach": "Recursive DFS: max depth is 1 + max(depth(left), depth(right)); base case is null node returns 0.",
+    "ground_truth_complexity": "O(n) time, O(h) space where h is tree height",
+    "problem_pattern": "tree_dfs"
+  }
+]

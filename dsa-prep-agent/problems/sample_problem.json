@@ -1,0 +1,6 @@
+{
+    "problem_text": "Given an array of integers and a target, return indices of the two numbers that add up to target.",
+    "ground_truth_approach": "Use a hash map to store seen numbers and their indices. For each number, check if (target - number) exists in the map.",
+    "ground_truth_complexity": "O(n) time, O(n) space",
+    "problem_pattern": "hash map / complement lookup"
+  }
